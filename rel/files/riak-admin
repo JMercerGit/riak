@@ -147,8 +147,8 @@ Show matching stats entries together with corresponding values
 The format of <entry> can be one of:
 - 'Dotted exometer name': In Exometer, entries are represented as [A,B,...].
 These names can be emulated on the command-line as A.B.... Wildcards are
-supported: '*' will match anything between deliminators (dots), whereas
-'**' will match anything including deliminators. Thus \`stat show \"*.**\"\`
+supported: '*' will match anything between delimiters (dots), whereas
+'**' will match anything including delimiters. Thus \`stat show \"*.**\"\`
 will match all stats entries. All Riak stat entry names start with 'riak',
 so \`stat show riak.**\` will match all riak stat entries.
 
@@ -180,7 +180,7 @@ The type can also be restricted:
 [riak,riak_core,converge_delay]: [{mean,0},{max,0}]
 [riak,riak_core,rebalance_delay]: [{mean,0},{max,0}]
 
-Note how multiple datapoints are separated by comma (no space).
+Note how multiple datapoints are separated by a comma (no space).
 
 Showing disabled entries:
 \$ bin/riak admin stat show riak.riak_kv.node.gets
